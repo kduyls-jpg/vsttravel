@@ -1,0 +1,172 @@
+{
+  "slug": "quoc-te-paris-5n4d",
+  "title": "Paris Lãng Mạn 5N4Đ",
+  "price": 45000000,
+  "participants": 156,
+  "duration": "5 ngày 4 đêm",
+  "location": "Paris, Pháp",
+  "rating": 4.9,
+  "cover": "https://source.unsplash.com/800x600/?paris,eiffel",
+  "description": "Khám phá thành phố ánh sáng Paris với những địa danh nổi tiếng thế giới: Tháp Eiffel, Khải Hoàn Môn, Bảo tàng Louvre, và thưởng thức ẩm thực Pháp tinh tế.",
+  "highlights": [
+    { "text": "Tham quan Tháp Eiffel - biểu tượng của Paris", "day": 2, "poiKey": "eiffel" },
+    { "text": "Khám phá Bảo tàng Louvre - bảo tàng lớn nhất thế giới", "day": 3, "poiKey": "louvre" },
+    { "text": "Dạo bộ trên Đại lộ Champs-Élysées", "day": 2 },
+    { "text": "Thưởng thức ẩm thực Pháp đẳng cấp", "day": 2 },
+    "Mua sắm tại các cửa hàng thời trang cao cấp"
+  ],
+  "includes": [
+    "Vé máy bay khứ hồi hạng phổ thông",
+    "Khách sạn 4 sao trung tâm Paris (4 đêm)",
+    "Ăn sáng buffet hàng ngày",
+    "Hướng dẫn viên tiếng Việt",
+    "Vé tham quan các điểm trong chương trình",
+    "Bảo hiểm du lịch quốc tế",
+    "Visa Schengen"
+  ],
+  "excludes": [
+    "Chi phí cá nhân",
+    "Các bữa ăn trưa/tối",
+    "Tiền tip cho HDV và tài xế",
+    "Phụ thu phòng đơn"
+  ],
+  "gallery": [
+    "https://source.unsplash.com/800x600/?paris,eiffel",
+    "https://source.unsplash.com/800x600/?louvre,museum",
+    "https://source.unsplash.com/800x600/?paris,seine",
+    "https://source.unsplash.com/800x600/?paris,notredame",
+    "https://source.unsplash.com/800x600/?paris,montmartre",
+    "https://source.unsplash.com/800x600/?paris,versailles",
+    "https://source.unsplash.com/800x600/?french,food",
+    "https://source.unsplash.com/800x600/?paris,street",
+    "https://source.unsplash.com/800x600/?paris,cafe",
+    "https://source.unsplash.com/800x600/?paris,night",
+    "https://source.unsplash.com/800x600/?paris,architecture",
+    "https://source.unsplash.com/800x600/?paris,bridge"
+  ],
+  "itinerary": [
+    {
+      "title": "TP.HCM – Paris",
+      "pois": [
+        {
+          "name": "Sân bay Charles de Gaulle",
+          "desc": "Đón khách tại sân bay, di chuyển về khách sạn nghỉ ngơi",
+          "images": ["https://source.unsplash.com/800x600/?airport,paris"]
+        }
+      ],
+      "foods": [
+        { "name": "Bữa tối tự do", "images": ["https://source.unsplash.com/800x600/?french,restaurant"] }
+      ],
+      "hotels": [
+        { "name": "Khách sạn 4 sao trung tâm Paris", "images": ["https://source.unsplash.com/800x600/?hotel,paris"] }
+      ]
+    },
+    {
+      "title": "Khám phá Paris",
+      "pois": [
+        {
+          "name": "Tháp Eiffel",
+          "key": "eiffel",
+          "desc": "Biểu tượng của Paris, cao 330m, tham quan và chụp ảnh",
+          "images": [
+            "https://source.unsplash.com/800x600/?eiffel,tower",
+            "https://source.unsplash.com/800x600/?eiffel,night",
+            "https://source.unsplash.com/800x600/?eiffel,view"
+          ]
+        },
+        {
+          "name": "Khải Hoàn Môn",
+          "desc": "Công trình kiến trúc nổi tiếng trên Đại lộ Champs-Élysées",
+          "images": ["https://source.unsplash.com/800x600/?arc,triomphe"]
+        },
+        {
+          "name": "Đại lộ Champs-Élysées",
+          "desc": "Con đường đẹp nhất Paris với các cửa hàng cao cấp",
+          "images": ["https://source.unsplash.com/800x600/?champs,elysees"]
+        }
+      ],
+      "foods": [
+        { "name": "Croissant & Café", "images": ["https://source.unsplash.com/800x600/?croissant,coffee"] },
+        { "name": "Bò bít tết Pháp", "images": ["https://source.unsplash.com/800x600/?steak,french"] }
+      ]
+    },
+    {
+      "title": "Bảo tàng Louvre & Sông Seine",
+      "pois": [
+        {
+          "name": "Bảo tàng Louvre",
+          "key": "louvre",
+          "desc": "Bảo tàng lớn nhất thế giới với Mona Lisa và Venus de Milo",
+          "images": [
+            "https://source.unsplash.com/800x600/?louvre,museum",
+            "https://source.unsplash.com/800x600/?louvre,pyramid",
+            "https://source.unsplash.com/800x600/?mona,lisa"
+          ]
+        },
+        {
+          "name": "Du thuyền sông Seine",
+          "desc": "Ngắm Paris từ sông Seine với các cây cầu lịch sử",
+          "images": ["https://source.unsplash.com/800x600/?seine,cruise"]
+        }
+      ],
+      "foods": [
+        { "name": "Escargot (ốc sên)", "images": ["https://source.unsplash.com/800x600/?escargot"] },
+        { "name": "Macaron", "images": ["https://source.unsplash.com/800x600/?macaron,french"] }
+      ]
+    },
+    {
+      "title": "Versailles & Montmartre",
+      "pois": [
+        {
+          "name": "Cung điện Versailles",
+          "desc": "Cung điện hoàng gia lộng lẫy với vườn hoa rộng lớn",
+          "images": [
+            "https://source.unsplash.com/800x600/?versailles,palace",
+            "https://source.unsplash.com/800x600/?versailles,garden"
+          ]
+        },
+        {
+          "name": "Đồi Montmartre",
+          "desc": "Khu phố nghệ thuật với Nhà thờ Sacré-Cœur",
+          "images": ["https://source.unsplash.com/800x600/?montmartre,paris"]
+        }
+      ],
+      "foods": [
+        { "name": "Crêpe", "images": ["https://source.unsplash.com/800x600/?crepe,french"] }
+      ]
+    },
+    {
+      "title": "Paris – TP.HCM",
+      "pois": [
+        {
+          "name": "Mua sắm tự do",
+          "desc": "Mua quà lưu niệm tại Galeries Lafayette",
+          "images": ["https://source.unsplash.com/800x600/?galeries,lafayette"]
+        }
+      ],
+      "foods": [
+        { "name": "Baguette", "images": ["https://source.unsplash.com/800x600/?baguette,french"] }
+      ]
+    }
+  ],
+  "departureDates": ["2025-12-15", "2025-12-22", "2025-12-29", "2026-01-05"],
+  "reviews": [
+    {
+      "id": "1",
+      "userName": "Nguyễn Thị Lan",
+      "rating": 5,
+      "comment": "Chuyến đi tuyệt vời! Paris đẹp hơn tưởng tượng. HDV nhiệt tình, lịch trình hợp lý.",
+      "date": "2025-10-15",
+      "helpful": 12
+    },
+    {
+      "id": "2",
+      "userName": "Trần Văn Minh",
+      "rating": 5,
+      "comment": "Tháp Eiffel và Louvre thật ấn tượng. Ẩm thực Pháp rất ngon!",
+      "date": "2025-10-10",
+      "helpful": 8
+    }
+  ]
+}
+

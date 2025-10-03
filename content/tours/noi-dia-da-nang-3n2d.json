@@ -1,0 +1,161 @@
+{
+  "slug": "noi-dia-da-nang-3n2d",
+  "title": "Đà Nẵng - Hội An 3N2Đ",
+  "price": 4500000,
+  "participants": 234,
+  "duration": "3 ngày 2 đêm",
+  "location": "Đà Nẵng, Việt Nam",
+  "rating": 4.8,
+  "cover": "https://source.unsplash.com/800x600/?danang,beach",
+  "description": "Khám phá thành phố đáng sống Đà Nẵng với bãi biển Mỹ Khê tuyệt đẹp, Bà Nà Hills, và phố cổ Hội An lãng mạn.",
+  "highlights": [
+    { "text": "Tham quan Bà Nà Hills - Cầu Vàng nổi tiếng", "day": 2, "poiKey": "bana" },
+    { "text": "Khám phá phố cổ Hội An - Di sản văn hóa thế giới", "day": 3, "poiKey": "hoian" },
+    { "text": "Tắm biển Mỹ Khê - Bãi biển đẹp nhất hành tinh", "day": 1 },
+    { "text": "Thưởng thức hải sản tươi sống", "day": 1 },
+    "Chụp ảnh tại Cầu Rồng phun lửa"
+  ],
+  "includes": [
+    "Vé máy bay khứ hồi",
+    "Khách sạn 4 sao gần biển (2 đêm)",
+    "Ăn sáng buffet hàng ngày",
+    "Hướng dẫn viên tiếng Việt",
+    "Vé tham quan các điểm trong chương trình",
+    "Vé cáp treo Bà Nà Hills",
+    "Bảo hiểm du lịch"
+  ],
+  "excludes": [
+    "Chi phí cá nhân",
+    "Các bữa ăn trưa/tối",
+    "Tiền tip cho HDV",
+    "Phụ thu phòng đơn"
+  ],
+  "gallery": [
+    "https://source.unsplash.com/800x600/?danang,beach",
+    "https://source.unsplash.com/800x600/?bana,hills",
+    "https://source.unsplash.com/800x600/?hoian,ancient",
+    "https://source.unsplash.com/800x600/?danang,bridge",
+    "https://source.unsplash.com/800x600/?danang,marble",
+    "https://source.unsplash.com/800x600/?hoian,lantern",
+    "https://source.unsplash.com/800x600/?vietnam,seafood",
+    "https://source.unsplash.com/800x600/?danang,sunset",
+    "https://source.unsplash.com/800x600/?hoian,river",
+    "https://source.unsplash.com/800x600/?danang,night",
+    "https://source.unsplash.com/800x600/?vietnam,beach",
+    "https://source.unsplash.com/800x600/?hoian,street"
+  ],
+  "itinerary": [
+    {
+      "title": "TP.HCM – Đà Nẵng",
+      "pois": [
+        {
+          "name": "Bãi biển Mỹ Khê",
+          "desc": "Bãi biển đẹp nhất hành tinh theo Forbes, tắm biển và thư giãn",
+          "images": [
+            "https://source.unsplash.com/800x600/?mykhe,beach",
+            "https://source.unsplash.com/800x600/?danang,beach,sunset"
+          ]
+        },
+        {
+          "name": "Cầu Rồng",
+          "desc": "Cầu biểu tượng của Đà Nẵng, phun lửa vào cuối tuần",
+          "images": ["https://source.unsplash.com/800x600/?dragon,bridge,danang"]
+        }
+      ],
+      "foods": [
+        { "name": "Hải sản tươi sống", "images": ["https://source.unsplash.com/800x600/?seafood,vietnam"] },
+        { "name": "Mì Quảng", "images": ["https://source.unsplash.com/800x600/?mi,quang"] }
+      ],
+      "hotels": [
+        { "name": "Khách sạn 4 sao gần biển", "images": ["https://source.unsplash.com/800x600/?hotel,danang"] }
+      ]
+    },
+    {
+      "title": "Bà Nà Hills",
+      "pois": [
+        {
+          "name": "Bà Nà Hills",
+          "key": "bana",
+          "desc": "Khu du lịch trên núi với Cầu Vàng nổi tiếng và làng Pháp",
+          "images": [
+            "https://source.unsplash.com/800x600/?golden,bridge,vietnam",
+            "https://source.unsplash.com/800x600/?bana,hills",
+            "https://source.unsplash.com/800x600/?french,village,vietnam"
+          ]
+        },
+        {
+          "name": "Cầu Vàng",
+          "desc": "Cây cầu được nâng đỡ bởi đôi bàn tay khổng lồ",
+          "images": ["https://source.unsplash.com/800x600/?golden,hands,bridge"]
+        },
+        {
+          "name": "Làng Pháp",
+          "desc": "Khu vực kiến trúc Pháp cổ điển trên đỉnh núi",
+          "images": ["https://source.unsplash.com/800x600/?french,architecture,vietnam"]
+        }
+      ],
+      "foods": [
+        { "name": "Buffet tại Bà Nà", "images": ["https://source.unsplash.com/800x600/?buffet,restaurant"] },
+        { "name": "Bánh mì Đà Nẵng", "images": ["https://source.unsplash.com/800x600/?banh,mi"] }
+      ]
+    },
+    {
+      "title": "Hội An – TP.HCM",
+      "pois": [
+        {
+          "name": "Phố cổ Hội An",
+          "key": "hoian",
+          "desc": "Di sản văn hóa thế giới với kiến trúc cổ kính và đèn lồng",
+          "images": [
+            "https://source.unsplash.com/800x600/?hoian,ancient,town",
+            "https://source.unsplash.com/800x600/?hoian,lantern",
+            "https://source.unsplash.com/800x600/?hoian,bridge"
+          ]
+        },
+        {
+          "name": "Chùa Cầu",
+          "desc": "Biểu tượng của Hội An, cầu ngói Nhật Bản cổ",
+          "images": ["https://source.unsplash.com/800x600/?japanese,bridge,hoian"]
+        },
+        {
+          "name": "Chợ đêm Hội An",
+          "desc": "Mua sắm đèn lồng và đặc sản Hội An",
+          "images": ["https://source.unsplash.com/800x600/?hoian,night,market"]
+        }
+      ],
+      "foods": [
+        { "name": "Cao lầu", "images": ["https://source.unsplash.com/800x600/?cao,lau"] },
+        { "name": "Bánh bao bánh vạc", "images": ["https://source.unsplash.com/800x600/?white,rose,cake"] },
+        { "name": "Cơm gà Hội An", "images": ["https://source.unsplash.com/800x600/?chicken,rice,hoian"] }
+      ]
+    }
+  ],
+  "departureDates": ["2025-11-20", "2025-11-27", "2025-12-04", "2025-12-11"],
+  "reviews": [
+    {
+      "id": "1",
+      "userName": "Lê Thị Hương",
+      "rating": 5,
+      "comment": "Đà Nẵng và Hội An đều rất đẹp! Bà Nà Hills ấn tượng, Hội An lãng mạn. Rất đáng đi!",
+      "date": "2025-10-18",
+      "helpful": 15
+    },
+    {
+      "id": "2",
+      "userName": "Phạm Văn Tùng",
+      "rating": 5,
+      "comment": "Cầu Vàng đẹp như mơ! Hải sản Đà Nẵng tươi ngon. Lịch trình vừa vặn.",
+      "date": "2025-10-12",
+      "helpful": 10
+    },
+    {
+      "id": "3",
+      "userName": "Hoàng Thị Mai",
+      "rating": 4,
+      "comment": "Tour tốt, khách sạn đẹp. Chỉ tiếc là thời gian ở Hội An hơi ngắn.",
+      "date": "2025-10-08",
+      "helpful": 6
+    }
+  ]
+}
+

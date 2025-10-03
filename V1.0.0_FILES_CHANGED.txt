@@ -1,0 +1,216 @@
+================================================================================
+VST TRAVEL v1.0.0 - FILES CHANGED
+================================================================================
+Release Date: 2025-10-03
+Build Status: SUCCESS
+TypeScript Errors: 0
+ESLint Errors: 0
+================================================================================
+
+FILES MODIFIED (6):
+================================================================================
+
+1. app/app/page.tsx
+   - Added: useSearchParams, useRef imports
+   - Added: postRefs, highlightedPostId state
+   - Added: useEffect for highlight logic (scroll + animation)
+   - Added: ref wrapper around PostCard for scroll target
+   Lines changed: ~30
+
+2. app/flights/page.tsx
+   - Removed: QuickDateChips import
+   - Removed: Quick date chips for departure (lines 186-198)
+   - Removed: Quick date chips for return (lines 200-213)
+   - Kept: QuickCityButtons only
+   - Changed: Label text "Chọn nhanh thành phố"
+   Lines changed: ~40
+
+3. app/hotels/page.tsx
+   - Removed: QuickDateChips import
+   - Removed: Quick date chips for check-in/out (lines 168-198)
+   - Added: minStars, isLocating, userLocation state
+   - Added: calculateDistance() function (Haversine)
+   - Added: handleFindNearMe() function (geolocation)
+   - Updated: handleSearch() - filter by stars, sort by distance
+   - Added: "📍 Tìm gần tôi" button in UI
+   - Added: Star filter dropdown (1-5⭐)
+   Lines changed: ~100
+
+4. components/community/AskCommunityDialog.tsx
+   - Updated: handleSubmit() with try-catch wrapper
+   - Added: payload field to post object
+   - Added: Success toast notification
+   - Added: Error toast notification
+   - Added: Error logging
+   Lines changed: ~30
+
+5. lib/mock-hotels.ts
+   - Updated: Hotel interface - added stars?, lat?, lng?, distance?
+   - Updated: generateHotels() - generate stars based on rating
+   - Updated: generateHotels() - generate random lat/lng
+   - Added: stars calculation logic
+   Lines changed: ~15
+
+6. CHANGELOG.md
+   - Added: v1.0.0 section at top
+   - Added: Features A-E documentation
+   - Added: Technical improvements
+   - Added: Files modified list
+   Lines changed: ~65
+
+================================================================================
+
+FILES CREATED (2):
+================================================================================
+
+1. V1.0.0_RELEASE_SUMMARY.md
+   - Comprehensive release summary
+   - All features A-F documented
+   - Code snippets and examples
+   - Testing checklist
+   - Metrics and deployment notes
+   Lines: ~300
+
+2. V1.0.0_FILES_CHANGED.txt
+   - This file
+   - Complete list of modified/created files
+   - Line counts and change descriptions
+   Lines: ~100
+
+================================================================================
+
+TOTAL CHANGES:
+================================================================================
+Files Modified:     6
+Files Created:      2
+Total Files:        8
+Lines Changed:      ~280
+Lines Added:        ~400
+Total Impact:       ~680 lines
+
+================================================================================
+
+BREAKDOWN BY FEATURE:
+================================================================================
+
+A. "Hỏi Cộng Đồng" (Ask Community):
+   - app/app/page.tsx (highlight logic)
+   - components/community/AskCommunityDialog.tsx (error handling + toast)
+   Total: ~60 lines
+
+B. Flights UI Simplification:
+   - app/flights/page.tsx (remove quick date chips)
+   Total: ~40 lines (mostly deletions)
+
+C. Hotels UI - Geolocation + Star Filter:
+   - app/hotels/page.tsx (geolocation + star filter)
+   - lib/mock-hotels.ts (stars, lat, lng)
+   Total: ~115 lines
+
+D. Profile/Family:
+   - No changes (already complete)
+   Total: 0 lines
+
+E. Header Cleanup:
+   - No changes (already verified)
+   Total: 0 lines
+
+F. Documentation:
+   - CHANGELOG.md
+   - V1.0.0_RELEASE_SUMMARY.md
+   - V1.0.0_FILES_CHANGED.txt
+   Total: ~465 lines
+
+================================================================================
+
+DEPENDENCIES CHANGED:
+================================================================================
+None. No new packages installed or removed.
+
+================================================================================
+
+STORAGE SCHEMA CHANGES:
+================================================================================
+
+1. vst_posts (localStorage):
+   - Added optional field: payload?: { kind: "tour"|"flight"|"hotel", data: any }
+   - Backward compatible (existing posts without payload still work)
+
+2. Hotel interface (TypeScript):
+   - Added optional fields: stars?, lat?, lng?, distance?
+   - Backward compatible (existing mock data still works)
+
+================================================================================
+
+AUTH FILES (CONSTRAINT CHECK):
+================================================================================
+✅ lib/auth-store.tsx - NOT MODIFIED
+✅ app/login/* - NOT MODIFIED
+✅ app/register/* - NOT MODIFIED
+✅ app/forgot-password/* - NOT MODIFIED
+✅ app/reset-password/* - NOT MODIFIED
+
+All auth constraints respected!
+
+================================================================================
+
+BUILD OUTPUT:
+================================================================================
+✓ Compiled successfully
+✓ Linting and checking validity of types
+✓ Collecting page data
+✓ Generating static pages (18/18)
+✓ Finalizing page optimization
+
+Route (app)                              Size     First Load JS
+├ ○ /                                    175 B          96.3 kB
+├ ○ /app                                 27.9 kB         183 kB
+├ ○ /flights                             4.69 kB         161 kB
+├ ○ /hotels                              3.99 kB         160 kB
+├ ○ /orders                              3.91 kB         138 kB
+├ ○ /profile                             15.6 kB         150 kB
+└ ... (other routes)
+
+================================================================================
+
+WARNINGS (Non-blocking):
+================================================================================
+- ESLint: Using `<img>` instead of Next.js `<Image />`
+  Affected files:
+  - components/community/PostCard.tsx
+  - components/tour/TourGallery.tsx
+  - components/tour/TourModal.tsx
+  - components/community/AskCommunityDialog.tsx
+
+  Recommendation: Replace with Next.js Image component in future release
+
+================================================================================
+
+TESTING STATUS:
+================================================================================
+⏳ Manual testing required (see V1.0.0_RELEASE_SUMMARY.md)
+
+Checklist:
+- [ ] A. "Hỏi Cộng Đồng" (3 locations)
+- [ ] B. Flights UI (simplified)
+- [ ] C. Hotels UI (geolocation + star filter)
+- [ ] D. Profile (already tested)
+- [ ] E. Header (verified)
+
+================================================================================
+
+GIT TAG (Manual Step Required):
+================================================================================
+Git not available in environment.
+
+To create tag manually:
+  git add -A
+  git commit -m "Release v1.0.0 - First Public Preview"
+  git tag v1.0.0
+  git push origin main --tags
+
+================================================================================
+
+END OF FILE
+================================================================================
+
